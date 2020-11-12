@@ -1,6 +1,6 @@
-**Lamp Lighter Badge** v0.4
+# Lamp Lighter Badge v0.4
 
-**Description**
+## Description
 Lamp Lighters (LLs) are holding an important lead and link function in a circle to illuminate, to navigate and to celebrate our work. It is through the LL that the circle manifests its purpose and accountabilities with razor sharp effectiveness. Their insight and understanding is shared in Collective Sensemaking (CS) of which they are automatically part of. Circles can have multiple LLs and LLs can be in multiple circles. There is only one badge per member and there can be no circle without a LL. 
 
 **Powers, Perks, and Possibilities**
