@@ -1,11 +1,11 @@
 ## Enviroments
-[Development](https://dao-dev.hypha.earth/hypha/)
-[Staging](https://staging-dao.hypha.earth/hypha)
-[Production](https://dao.hypha.earth/hypha/)
+* [Development](https://dao-dev.hypha.earth/hypha/)
+* [Staging](https://staging-dao.hypha.earth/hypha)
+* [Production](https://dao.hypha.earth/hypha/)
 
 
 ## Kanban board
-[Hypha DHO](https://github.com/orgs/hypha-dao/projects/1)
+* [Hypha DHO](https://github.com/orgs/hypha-dao/projects/1)
 
 
 
