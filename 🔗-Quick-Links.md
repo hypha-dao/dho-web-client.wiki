@@ -1,7 +1,7 @@
 ## Enviroments
-[https://dao-dev.hypha.earth/hypha/](https://dao-dev.hypha.earth/hypha/ "https://dao-dev.hypha.earth/hypha/")
-[https://staging-dao.hypha.earth/hypha](https://staging-dao.hypha.earth/hypha "https://staging-dao.hypha.earth/hypha")
-[https://dao.hypha.earth/hypha/](https://dao.hypha.earth/hypha/ "https://dao.hypha.earth/hypha/")
+* [https://dao-dev.hypha.earth/hypha/](https://dao-dev.hypha.earth/hypha/ "https://dao-dev.hypha.earth/hypha/")
+* [https://staging-dao.hypha.earth/hypha](https://staging-dao.hypha.earth/hypha "https://staging-dao.hypha.earth/hypha")
+* [https://dao.hypha.earth/hypha/](https://dao.hypha.earth/hypha/ "https://dao.hypha.earth/hypha/")
 
 
 ## Kanban board
