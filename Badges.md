@@ -1,3 +1,35 @@
+# Admin Badge
+## Specs
+Summary:
+As a DAO user I would like to be able to have admin badge so I can change the configuration settings.
+
+AC:
+Configuration Page:
+
+ General Settings
+ Voting Settings
+ Communication
+ Design
+Pricing Plan:
+
+ Activate Plan
+ Manage Plan
+Other:
+
+ should be able to enroll (enroller badge included)
+ should be able to sign redemptions (treasurer badge included)
+NOT included:
+
+ Rights of North Star Badge
+Duration:
+
+permanent for now
+Note:
+
+Admin has the ennroller & treausere badge rights (but only shows "admin" in frontend)
+Specific rights for Ecosystem Admin Badge come in phase 2 (separate Badge?)
+
+
 # Enroller Badge
 ## Description
 
@@ -29,3 +61,15 @@ Serving in Treasury is a great fit for members with a financial acumen, and also
 - advise the treasury developers on how to improve the product
 - maintain documentation on treasury procedures
 - teach and mentor new treasurers
+
+
+## Specs
+### Summary:
+As a DAO user I want to be able to have a Treasurer Badge, so I can pay out compensation.
+
+### Features:
+ability to sign payouts
+ability to enable/disable cash redemptions
+
+
+ 
