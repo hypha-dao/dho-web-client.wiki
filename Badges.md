@@ -64,12 +64,12 @@ Serving in Treasury is a great fit for members with a financial acumen, and also
 
 
 ## Specs
-### Summary:
+*Summary:*
 As a DAO user I want to be able to have a Treasurer Badge, so I can pay out compensation.
 
-### Features:
-ability to sign payouts
-ability to enable/disable cash redemptions
+*Features:*
+- ability to sign payouts
+- ability to enable/disable cash redemptions
 
 
  
