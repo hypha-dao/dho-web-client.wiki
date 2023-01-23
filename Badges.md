@@ -5,8 +5,8 @@ The Enroller has fiduciary responsibility to protect members of the DHO. When a 
 
 ## Powers, Perks, and Possibilities
 
-* 		enroll new member into the organization
-* 		disapprove of new member
+- enroll new member into the organization
+- disapprove of new member
 
 
 
@@ -21,11 +21,11 @@ Serving in Treasury is a great fit for members with a financial acumen, and also
 
 ## Powers, Perks, and Possibilities
 
-* 		sign redemption transactions in the treasury section of the DHO
-* 		sign multi-sig transactions in the multi-sig section of the DHO
-* 		disapprove any of the above transactions
-* 		register transaction details across chains as required
-* 		respond to member questions about transaction status or questions
-* 		advise the treasury developers on how to improve the product
-* 		maintain documentation on treasury procedures
-* 		teach and mentor new treasurers
+- sign redemption transactions in the treasury section of the DHO
+- sign multi-sig transactions in the multi-sig section of the DHO
+- disapprove any of the above transactions
+- register transaction details across chains as required
+- respond to member questions about transaction status or questions
+- advise the treasury developers on how to improve the product
+- maintain documentation on treasury procedures
+- teach and mentor new treasurers
