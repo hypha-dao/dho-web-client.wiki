@@ -11,6 +11,7 @@
 ## Powers, Perks, and Possibilities
 - manage configuration settings of the organisation
 - manage payment plan of the organisation
+- admin has the ennroller & treausere badge rights (but only shows "admin" in frontend)
 
 ## Description
 The Enroller has fiduciary responsibility to protect members of the DHO. When a new member enters the organizations through a new member application, enrollers are responsible to approving or rejecting the application. To execute this duty, enrollers must be aware of new members in the application pipeline and decide together with other enrollers, if the organization has the capacity to enroll new members. There is no direct interaction with the applicant necessary as this is handled by the respective circles.
@@ -41,3 +42,7 @@ Serving in Treasury is a great fit for members with a financial acumen, and also
 # North Star
 ## Description
 ## Powers, Perks, and Possibilities
+
+- can be used to down vote a proposal that would otherwise pass.
+- If at least 2 out of 3 north star badge holders vote against a proposal in the normal voting process, this is considered a veto and the vote fails.
+- A single north star badge "no" vote has no impact other than the negative votes of the badge holder which are counted as usual.
