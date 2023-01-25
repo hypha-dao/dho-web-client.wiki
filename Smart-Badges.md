@@ -6,6 +6,8 @@
 
 # Admin Badge
 ## Description
+The Admin has fiduciary responsibility to manage configuration settings and payment plan of the DHO.
+
 ## Powers, Perks, and Possibilities
 - manage configuration settings of the organisation
 - manage payment plan of the organisation
