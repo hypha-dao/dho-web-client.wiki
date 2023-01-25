@@ -42,6 +42,9 @@ Serving in Treasury is a great fit for members with a financial acumen, and also
 
 
 # North Star
+The North Star has fiduciary responsibility to put in a veto for critical proposals.
+
+
 ## Description
 ## Powers, Perks, and Possibilities
 
