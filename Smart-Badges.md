@@ -5,8 +5,12 @@
 
 
 # Admin Badge
+## Description
 
 # Enroller Badge
+## Powers, Perks, and Possibilities
+- manage configuration settings of the organisation
+- manage payment plan of the organisation
 
 ## Description
 The Enroller has fiduciary responsibility to protect members of the DHO. When a new member enters the organizations through a new member application, enrollers are responsible to approving or rejecting the application. To execute this duty, enrollers must be aware of new members in the application pipeline and decide together with other enrollers, if the organization has the capacity to enroll new members. There is no direct interaction with the applicant necessary as this is handled by the respective circles.
