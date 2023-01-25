@@ -1,5 +1,6 @@
 
-[Badges.pdf](https://github.com/hypha-dao/dho-web-client/files/10499935/Badges.pdf)
+![smart badges](https://user-images.githubusercontent.com/7712798/214582465-b7fbd566-1c2c-475a-be58-c19eb44bedb6.jpg)
+
 
 
 
