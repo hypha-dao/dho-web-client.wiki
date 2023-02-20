@@ -5,8 +5,12 @@
 * [Production](https://dao.hypha.earth/hypha/)
 
 ## EOS
-* https://eos-testnet.hypha.earth/
-* https://eos.hypha.earth/
+
+* [Development](https://eos-testnet.hypha.earth/)
+* [Staging]()
+* [Production](https://eos.hypha.earth/)
+
+
 
 
 ## Kanban board
