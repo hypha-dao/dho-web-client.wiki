@@ -4,7 +4,7 @@
 * [Staging](https://staging-dao.hypha.earth/hypha)
 * [Production](https://dao.hypha.earth/hypha/)
 
-## EOS
+### EOS
 
 * [Development](https://eos-testnet.hypha.earth/)
 * [Staging]()
