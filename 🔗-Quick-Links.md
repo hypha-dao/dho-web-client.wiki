@@ -1,7 +1,12 @@
 ## Enviroments
+### Telos
 * [Development](https://dao-dev.hypha.earth/hypha/)
 * [Staging](https://staging-dao.hypha.earth/hypha)
 * [Production](https://dao.hypha.earth/hypha/)
+
+## EOS
+* https://eos-testnet.hypha.earth/
+* https://eos.hypha.earth/
 
 
 ## Kanban board
