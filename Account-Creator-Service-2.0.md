@@ -14,9 +14,9 @@ It will initially work on Telos and EOS chains.
 
 It will provide a standard REST API with no vendor lock-in. 
 
-## Design 
+## Implementation 
 
-#### Definitions
+### Definitions
 secret code: The secret, a random String
 
 hashed secret: sha256 of secret
