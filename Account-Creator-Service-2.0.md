@@ -12,6 +12,8 @@ It can be used in different ways:
 
 It will initially work on Telos and EOS chains.
 
+It will provide a standard REST API with no vendor lock-in. 
+
 ## Design 
 
 Definitions
