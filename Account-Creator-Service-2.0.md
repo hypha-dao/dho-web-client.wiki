@@ -16,9 +16,11 @@ It will provide a standard REST API with no vendor lock-in.
 
 ## Design 
 
-Definitions
+#### Definitions
 secret code: The secret, a random String
+
 hashed secret: sha256 of secret
+
 account name: valid EOSIO account name
 
 
