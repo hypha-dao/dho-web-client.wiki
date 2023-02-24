@@ -58,6 +58,8 @@ result:
 400 - Bad Request - reason: invalid key format
 400 - Bad Request - reason: invalid json body
 
+A code that is used is deleted from the database. Each code is good for one account.
+
 - POST add_key (protected)
 * can only be called from localhost
 { 
@@ -73,3 +75,18 @@ result:
 }
 200 - OK - success returns
 404 - Key not found
+
+## Clients
+
+### Hypha Proof of human service
+
+One client with an API key is the Hypha DAO proof of human service [TBD link]
+
+This service makes sure a new user signing up is a human using SMS verification or captcha verification, or any other verification. 
+
+The service has an API key that allows it to add_code endpoint.
+
+
+### Hypha Wallet
+
+Hypha wallet will call create_account using codes it receives via invite link
