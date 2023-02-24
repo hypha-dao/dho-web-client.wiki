@@ -26,6 +26,12 @@ account name: valid EOSIO account name
 
 ### Endpoints
 
+#### Add Code
+
+- Authorized services can use this to add a code to the backend. 
+- Request must have a valid API key.
+
+```
 - POST add_code (protected)
 { 
     code: <sha256 of secret>,
@@ -33,14 +39,17 @@ account name: valid EOSIO account name
 Headers:
 Authorization: apikey <api_key>
 
-Authorized services can use this to add a code to the backend.
-Request must have a valid API key, or 
-
 responses:
 200 - OK - success returns transaction hash { tx_id: ... }
 400 - Bad Request - reason: invalid api key
 400 - Bad Request - reason: invalid code
+```
 
+#### Create Account
+
+- A code that is used is deleted from the database. Each code is good for one account.
+
+```
 - POST create_account (public) 
 
 body:
@@ -57,24 +66,32 @@ result:
 400 - Bad Request - reason: account name not available
 400 - Bad Request - reason: invalid key format
 400 - Bad Request - reason: invalid json body
+```
 
-A code that is used is deleted from the database. Each code is good for one account.
 
-- POST add_key (protected)
+#### Add API Key
+
+```
+- POST add_api_key (protected)
 * can only be called from localhost
 { 
     api_key: <api key> 
 }
 200 - OK - success returns
 400 - Bad Request - reason: invalid api key
+```
 
-- DELETE delete_key (protected)
+#### Delete API Key
+
+```
+- DELETE delete_api_key (protected)
 * can only be called from localhost
 { 
     api_key: <api key> 
 }
 200 - OK - success returns
 404 - Key not found
+```
 
 ## Clients
 
