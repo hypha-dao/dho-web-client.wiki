@@ -1,4 +1,4 @@
-## Enviroments
+## Environments
 ### Telos
 * [Development](https://dao-dev.hypha.earth/hypha/)
 * [Staging](https://staging-dao.hypha.earth/hypha)
@@ -7,7 +7,7 @@
 ### EOS
 
 * [Development](https://eos-testnet.hypha.earth/)
-* [Staging]()
+* [Staging](https://eos-staging.hypha.earth/)
 * [Production](https://eos.hypha.earth/)
 
 
