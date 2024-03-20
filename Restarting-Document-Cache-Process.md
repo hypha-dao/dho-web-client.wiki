@@ -3,8 +3,6 @@ How to restart the GraphQL Document Cache Processor
 Ensure that processor has actually stuck
 Under the DGraph cloud ( https://cloud.dgraph.io/_/explorer ) choose the right namespace and query the cursor.
 
-https://cloud.dgraph.io/_/explorer
-
 `query Cursors {`
   `queryCursor(first: 10, offset: 0) {`
     `id`
