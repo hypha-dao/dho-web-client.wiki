@@ -28,6 +28,10 @@ Run the following command to get the latest logs
 ```
 systemctl status hypha-doccache-processor.service
 ```
+
+```
+journalctl -u hypha-doccache-processor.service -n 100 -f
+```
 Try to run the service again with 
 
 ```
