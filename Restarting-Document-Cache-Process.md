@@ -50,4 +50,7 @@ and running the command
 ```
 Running manually the process would also show you the error, so you could debug it that way
 
+### 4 Deploying a new version
+
+Replace the file  hypha-doccache-processor on ~/app with a new file using scp 
 
